@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:SmartStepApp.ViewModels"
+             x:Class="SmartStepApp.Views.AlertaPage"
+             Title="Alerta de Proximidad"
+             BackgroundColor="#121212">
+
+    <ContentPage.BindingContext>
+        <vm:AlertaViewModel />
+    </ContentPage.BindingContext>
+
+    <VerticalStackLayout VerticalOptions="Center" Spacing="25" Padding="30">
+
+        <Label Text="{Binding AlertaActual.Titulo}" 
+               TextColor="{Binding AlertaActual.ColorHex}" 
+               FontSize="32" FontAttributes="Bold" HorizontalOptions="Center" />
+
+        <Label Text="{Binding AlertaActual.Estado}" 
+               TextColor="White" FontSize="18" HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+</ContentPage>
