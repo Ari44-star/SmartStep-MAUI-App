@@ -13,12 +13,11 @@ namespace SmartStepApp.ViewModels
 
         public AlertaViewModel()
         {
-            // Datos simulados para la Actividad 2
             AlertaActual = new Alerta
             {
-                Titulo = "OBSTÁCULO DETECTADO",
+                Titulo = "ALERTA: OBSTÁCULO DETECTADO",
                 Estado = "Distancia crítica: 10cm",
-                ColorHex = "#FF5F1F" // El naranja de tu diseño en Figma
+                ColorHex = "#FF5F1F" 
             };
         }
     }
